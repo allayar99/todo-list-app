@@ -1,0 +1,96 @@
+.wrapper {
+ position: relative;
+ display: flex;
+ box-sizing: border-box;
+ justify-content: center;
+ align-items: center;
+ width: 100%;
+ height: 690px;
+
+ background-color: rgb(66, 66, 244);
+}
+
+.box {
+    position: absolute;
+
+    border: 1px, solid, #333;
+    border-radius: 5px;
+    
+    background-color: rgb(252, 252, 252);
+    
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    height: auto;
+    padding: 30px;
+    
+}
+
+.input {
+    background-color: #f3f3f3f3;
+    box-sizing: border-box;
+
+    width: 500px;
+    height: 40px;
+
+    border: 1px solid #333;
+    border-radius: 5px;
+
+    flex: 1;
+}
+
+.add:hover {
+    background-color: rgb(56, 56, 222);
+}
+
+.add {
+    background-color: rgb(76, 76, 242);
+
+    width: 70px;
+    height: 45px;
+
+    border: 1px, solid, #333;
+    border-radius: 5px;
+
+    cursor: pointer;
+    flex-shrink: bold;
+    
+}
+
+
+.task-item {
+     display: flex;
+     background-color: #f3f3f3f3;
+    
+     margin-right: 20px;
+     margin-top: 10px;
+     padding: 2px;
+
+     justify-content: space-between;
+     align-items: center;
+     
+
+     border: 1px, solid, #333;
+     border-radius: 5px;
+
+}
+
+.deleteBtn {
+   background-color: rgb(76, 76, 242);
+   cursor: pointer;
+   flex-shrink: 0;
+   
+    background-image: url(./img/trash-can-regular-full.svg);
+    background-size: cover;
+    
+    display: flex; 
+    align-items: center;
+    justify-content: center;
+
+   width: 65px;
+   height: 40px;
+
+   border: 1px, solid, #333;
+   border-radius: 5px;
+
+}
